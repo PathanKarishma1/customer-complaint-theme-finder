@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.streamlit/
+*.pyc
+outputs/*
+data/complaints_processed.csv
+results/*.csv
